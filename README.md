@@ -1,6 +1,8 @@
 ### Hello 
 Studying [Computer Science](https://eecs.ntut.edu.tw/index.php) at Taipei Tech, Taiwan
 
+Interested in low-level systems programming, computer architecture, compilers, and operating systems.
+
 Here is my [Instagram](https://www.instagram.com/amragang.1011/) 
 
 ## Tech stack
